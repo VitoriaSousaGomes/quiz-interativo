@@ -81,14 +81,8 @@ quiz-time/
 
 ## 🚀 Como executar
 
-1. Clone este repositório:
-
-```bash
-git clone [URL-DO-REPOSITORIO]
-```
-
-2. Abra a pasta do projeto.
-3. Execute o arquivo `index.html` no navegador.
+Acesse esse link no navegador
+[https://vitoriasousagomes.github.io/quiz-interativo/]
 
 ## 🎨 Identidade visual
 
