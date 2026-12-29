@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quiz Time</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main>
+        <section id="tela-inicial" class="tela">
+            <h1>Quiz Time</h1>
+            <p>Está pronta para testar seus conhecimentos?</p>
+            <p>São 10 perguntas de conhecimentos gerais, com desafios que vão ficando cada vez mais difíceis</p>
+            <button id="btn-comecar">Começar desafio!</button>
+        </section>
+
+        <section id="tela-perguntas" class="tela tela-quiz oculta">
+            <h2 id="numero-pergunta">Pergunta 1 de 10</h2>
+            <progress id="progresso" value="1" max="10"></progress>
+            <p id="texto-pergunta">Pergunta</p>
+            <div class="alternativas">
+                <button class="alternativa">A</button>
+                <button class="alternativa">B</button>
+                <button class="alternativa">C</button>
+                <button class="alternativa">D</button>
+            </div>
+            <div id="feedback">
+                <p id="texto-feedback">Aguardando resposta...</p>
+            </div>
+            <button id="btn-proximo" class="oculta">Próxima pergunta</button>
+        </section>
+
+        <section id="tela-resultado" class="tela oculta">
+            <h2>Quiz concluído</h2>
+            <p id="pontuacao-final">0 de 100</p>
+            <p id="total-acertos">0 acertos</p>
+            <p id="recorde">Seu recorde: 0 pontos</p>
+            <button id="btn-reiniciar">Jogar novamente!</button>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
